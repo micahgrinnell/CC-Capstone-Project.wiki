@@ -6,6 +6,21 @@ I have also been in contact with one of the professors about getting some white-
  
 Below you will find links to my findings and project:
 
+## Capstone Transition to ProtectCLI
+Adam has updated those doing white-box switching projects that he could no longer obtain the hardware from the UK company he had found. Due to COVID-19, there have been limitations with shipping internationally. 
+
+After a meeting with Adam, I have decided to move to focus on ProtectCLI devices and their capabilities. We discussed:
+
+* layer 3 focus rather than 2 (routers vs switches)
+* redudancy with vyos or pfsense (dynamic rules, feeds operation intelligence) 
+* additional edge routers and distribution routers (can be obtained through extras at Champlain)
+* design project 2 - protectli config - ansible 
+* design project 3 - scaleable or redundant 
+*  project 1 - document limitations: couldn't get hardware
+* neither me nor the school should pay ~$2000 for other bare-metal switches
+* openflow
+
+
 ## Project Plan
 * Milestone and Issues
    * [Project 1](https://github.com/micahgrinnell/CCC-410ITS/projects/2)
