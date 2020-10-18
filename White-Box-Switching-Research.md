@@ -28,7 +28,7 @@ This short video gives a basic fundamental overview of what white-box switching 
 
 ## [Myth-busting: White-box Switches are No Bargain](https://blogs.cisco.com/news/myth-busting-white-box-switches-are-no-bargain)
 
-A conflicting view on White Boxes from Cisco bashing it's "hidden costs"
+A conflicting view on White Boxes from Cisco bashing it's "hidden costs".
 
 * Two independent reports highlight how the up-front cost savings of white box switches are small when compared to traditional vendors
   * "Whitebox Switches are Not Exactly a Bargain" Deutsche Bank (No article found)
@@ -55,9 +55,25 @@ This Cumulus report highlights total cost reduction in their customers when they
 ![capstone2](https://user-images.githubusercontent.com/47792060/96374974-1acca680-1144-11eb-91b8-6caaf5324fc9.PNG)
 * Overall, according to NVIDIA and Cumulus' sales, their customers save much more money when choosing their open products and solutions 
 
+## [The Pros & Cons of a Potential Market Disrupter](https://www.idg.com/the-pros-cons-of-a-potential-market-disrupter/)
+
+An article from International Data Group about the future of enterprise networking.
+
+* Lessons learned through the tests Network World performed on white-box switches through IDG's Clear Choice Test program
+  * Bare-Metal Switching wins in having lower costs than proprietary products 
+  * Due to NOSs being Linux based network design is much more flexible
+  * White-box switching allows for portability with other hardware
+  * Different and accessible switching syntax vs. inaccessible complicated proprietary syntax
+  * Routing syntax is mostly the same 
+  * The learning curve for open-source solutions can lead to higher costs (certifications, professionals, etc.)
+  * Complex data storage can cause issues when using several different applications/systems
+  * Performance of hardware and software is consistent and high quality
+* Overall, it feels like the pros outweigh the cons of using white-box switching
+  * The biggest downside appears to be the accessibility/learning of the tools in question
+
 ## [Open Network Linux](https://opennetlinux.org/index.html)
  
-This is my basic research for the NOS ONL 
+This is my basic research for the NOS ONL.
 
 * "ONL is an Open-source, foundational platform software layer for next-generation, modular NOS architecture on open networking hardware"
 * Certificates offered for those who complete these prerequisites:
@@ -76,7 +92,7 @@ Information describing network switch model, chipsets (CPU, Switching), hardware
 
 ## [DENT](https://dent.dev/)
 
-DENT is a new project started by The Linux Foundation
+DENT is a new project started by The Linux Foundation.
 
 * Goal is to "enable the creation of Network OS for Disaggregated Network Switches in campus and remote enterprise locations" and "to unify and grow the community of Silicon Vendors, ODMs, System Integrators, OEMs, and end-users to create an ecosystem of contributors around a full-featured network operating system."
 * Members of this project include:
