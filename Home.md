@@ -10,7 +10,7 @@ This is the wiki for my 2020 Capstone project at Champlain College. Below you wi
 ## Capstone Design (CC-410)
 ### Capstone Topic Ideas
 * [[White Box Switching]]
-* [[]]
+* [[BGP Hijacking]]
 
 ## Design Projects
 * [[Design Project 1]]
