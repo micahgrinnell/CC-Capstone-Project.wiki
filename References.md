@@ -10,3 +10,5 @@
 | | Introduction on the capabilities of white-box switching
 | [5](references#5) | [Bombal, David. Pica8 WhiteBox Switching, SDN and OpenFlow Fundamentals. [Electronic Resource]. 1st edition, Packt Publishing, 2018](http://eds.b.ebscohost.com.cobalt.champlain.edu/eds/detail/detail?vid=0&sid=30da062d-77d5-4999-a62d-0e30c1af15ba%40pdc-v-sessmgr06&bdata=JnNpdGU9ZWRzLWxpdmUmc2NvcGU9c2l0ZQ%3d%3d#db=cat08107a&AN=cclc.b1910173)
 | | Another resource for PICA8 research
+| [6](references#6) | [Bare Metal Networking - Leveraging “White Box" Thinking](https://www.pica8.com/wp-content/uploads/pica-whitepaper-white-box.pdf)
+| | PICA8 made guide/market data on white-box switching
