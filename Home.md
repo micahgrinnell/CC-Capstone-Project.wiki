@@ -1,0 +1,21 @@
+# Micah Grinnell's Capstone Wiki
+
+This is the wiki for my 2020 Capstone project at Champlain College. Below you will find my personal information as well as general information as well as documentation about my project. 
+
+## Personal Links
+* [[About Me]]
+* [[LinkedIn]]
+* [[Email]]
+
+## Capstone Design (CC-410)
+### Capstone Topic Ideas
+* [[White Box Switching]]
+* [[]]
+
+## Design Projects
+* [[Design Project 1]]
+* [[Design Project 2]]
+* [[Capstone Topic]]
+* [[References]] 
+
+# Capstone Implementation (CCC-412)
