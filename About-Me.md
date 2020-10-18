@@ -1,0 +1,1 @@
+Hello,  I am Micah Grinnell, a 4th-year Computer Networking and Cyber Security Major at Champlain College. I am originally from Massachusetts but came to Vermont in 2017 to study in Burlington, Vermont. I have completed several IT-related internships located in Vermont and hope to enter the Cyber Security industry as soon as I graduate in May of 2021. 
