@@ -1,5 +1,5 @@
 # Research Hub
-Below will be the compilation of all the research I have completed on white-box switching, its financial and technical benefits, and other data. Each header is a separate reference with a corresponding link.
+Below will be the compilation of all the research I have completed on white-box switching, its financial and technical benefits, and other data. Each header is a separate reference or topic with a corresponding link.
 
 ## [Bare Metal Networking - Leveraging "White Box" Thinking (2014)](https://www.pica8.com/wp-content/uploads/pica-whitepaper-white-box.pdf)
  
@@ -39,4 +39,24 @@ A conflicting view on White Boxes from Cisco bashing it's "hidden costs"
 * "Cisco analysis shows that white-box switches are more expensive when you include operational expenditures, such as integration of third-party software, tools and support costs"
 * Overall this seems like a Cisco ploy in order to steer people away from white boxes 
   * They want people to purchase their products so they will say that their competition is more expensive. 
+
+## [Open Networking vs. Legacy Networking](https://cumulusnetworks.com/lp/total-cost-ownership/)
+ 
+This Cumulus report highlights total cost reduction in their customers when they switched to open networking. The data is based on their sales of their NVIDIA Cumulus Linux products.
+
+### Important Findings
+* "In this report, we demonstrate the economic benefits of building and operating a modern Layer 3 leaf/spine data center with web-scale-inspired networking as compared to traditional networking with a closed vendor."
+* Modern data centers are turning to the scalable and distributed leaf/spine network design with layer 3
+   * Although this design and data is meant for larger enterprises, the findings are still important
+* Below is a price comparison of a specific leaf/spine network which is designed for oversubscription of 3:1
+![capstone1](https://user-images.githubusercontent.com/47792060/96374893-98dc7d80-1143-11eb-80f9-e81a6d8663dc.PNG)
+* The costs include
+  * Switch hardware 
+  * Required optics and DAC to complete PODs
+  * OS required for layer 3
+  * Software updates and support for 3 years
+* The next graph shows how using open networking solutions saves more money when scaling
+![capstone2](https://user-images.githubusercontent.com/47792060/96374974-1acca680-1144-11eb-91b8-6caaf5324fc9.PNG)
+* Overall, according to NVIDIA and Cumulus' sales, their customers save much more money when choosing their open products and solutions 
+
 
