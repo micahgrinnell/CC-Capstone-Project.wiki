@@ -73,3 +73,19 @@ Information describing network switch model, chipsets (CPU, Switching), hardware
    * Their goal is to be a development platform for users to build their own forwarding applications
    * For example, Big Switch Network SwitchLight OS is based on ONL
 * There is a ton of [documentation](https://opennetlinux.org/doc-building.html) on their website for building ONL out
+
+## [DENT](https://dent.dev/)
+
+DENT is a new project started by The Linux Foundation
+
+* Goal is to "enable the creation of Network OS for Disaggregated Network Switches in campus and remote enterprise locations" and "to unify and grow the community of Silicon Vendors, ODMs, System Integrators, OEMs, and end-users to create an ecosystem of contributors around a full-featured network operating system."
+* Members of this project include:
+  * Amazon
+  * Cumulus Networks
+  * Delta Electronics Inc
+  * Marvell
+  * Mellanox
+  * Wistron NeWeb
+  * Edge-Core Networks
+* Will utilize the Linux Kernel, Switchdev, and other Linux based projects
+* It's still in development but those wishing to join can do so through their website
