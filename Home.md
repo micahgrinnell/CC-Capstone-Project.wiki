@@ -4,7 +4,7 @@ This is the wiki for my 2020 Capstone project at Champlain College. Below you wi
 
 ## Personal Links
 * [[About Me]]
-* [[LinkedIn]]
+* [LinkedIn](https://www.linkedin.com/in/micah-grinnell/)
 * [[Email]]
 
 ## Capstone Design (CC-410)
