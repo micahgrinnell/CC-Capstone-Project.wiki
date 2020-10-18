@@ -5,7 +5,6 @@ Below will be the compilation of all the research I have completed on white-box 
  
 This is a relatively older source, originating from PICA8, a prominent NOS development organization. 
 
-### Important Findings
 * White Boxes are becoming much more popular 
   * [InfoWorld](https://www.infoworld.com/article/2609937/the-rise-of-white-box-switches.html) authors predicted a "sizeable uptick in white box sales over the next five years" (2015-2020)
   * Former Cisco CEO John Chambers said white boxes are a threat to the company's margins
@@ -22,7 +21,6 @@ This is a relatively older source, originating from PICA8, a prominent NOS devel
  
 This short video gives a basic fundamental overview of what white-box switching is and what its capabilities are. 
 
-### Important Findings
 * Pica8 allows one to run a Linux based operating system in 2 different formats
   * Layer 2/3 switch using BGP and OSPF
   * Open vSwitch with open flow controllers
@@ -32,7 +30,6 @@ This short video gives a basic fundamental overview of what white-box switching 
 
 A conflicting view on White Boxes from Cisco bashing it's "hidden costs"
 
-### Important Findings
 * Two independent reports highlight how the up-front cost savings of white box switches are small when compared to traditional vendors
   * "Whitebox Switches are Not Exactly a Bargain" Deutsche Bank (No article found)
   * ["The Myth of White-Box Network Switches" Forrester](https://www.forrester.com/report/The+Myth+Of+WhiteBox+Network+Switches/-/E-RES118267)
@@ -44,7 +41,6 @@ A conflicting view on White Boxes from Cisco bashing it's "hidden costs"
  
 This Cumulus report highlights total cost reduction in their customers when they switched to open networking. The data is based on their sales of their NVIDIA Cumulus Linux products.
 
-### Important Findings
 * "In this report, we demonstrate the economic benefits of building and operating a modern Layer 3 leaf/spine data center with web-scale-inspired networking as compared to traditional networking with a closed vendor."
 * Modern data centers are turning to the scalable and distributed leaf/spine network design with layer 3
    * Although this design and data is meant for larger enterprises, the findings are still important
@@ -59,4 +55,21 @@ This Cumulus report highlights total cost reduction in their customers when they
 ![capstone2](https://user-images.githubusercontent.com/47792060/96374974-1acca680-1144-11eb-91b8-6caaf5324fc9.PNG)
 * Overall, according to NVIDIA and Cumulus' sales, their customers save much more money when choosing their open products and solutions 
 
+## [Open Network Linux](https://opennetlinux.org/index.html)
+ 
+This is my basic research for the NOS ONL 
 
+* "ONL is an Open-source, foundational platform software layer for next-generation, modular NOS architecture on open networking hardware"
+* Certificates offered for those who complete these prerequisites:
+   * ONLP and other necessary code supporting the device submitted to ONL repository via a pull request (https://github.com/opencomputeproject/OpenNetworkLinux/pulls)
+ONLP output from the device being submitted with at least two cables per port speed in device
+Public or private availability of ONIE and other software (rom, cpld, etc)
+Information describing network switch model, chipsets (CPU, Switching), hardware revision, switch ROM and ONIE version
+* Software is based on Debian Linux 
+* ONL supports multiple switch fabric APIs including: OF-DPA, OpenNSL and SAI
+* ONL is also compatible with forwarding agents such as: FRRouting, Quagga, Bird, Facebook FBOSS, Google gNOS and Azure SONiC
+* ONL is very base-level, only providing example packet forwarding code
+   * It's up to the user (or others) to write their own packet forwarding code
+   * Their goal is to be a development platform for users to build their own forwarding applications
+   * For example, Big Switch Network SwitchLight OS is based on ONL
+* There is a ton of [documentation](https://opennetlinux.org/doc-building.html) on their website for building ONL out
