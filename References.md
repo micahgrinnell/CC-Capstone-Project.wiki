@@ -12,3 +12,9 @@
 | | Another resource for PICA8 research
 | [6](references#6) | [Bare Metal Networking - Leveraging “White Box" Thinking](https://www.pica8.com/wp-content/uploads/pica-whitepaper-white-box.pdf)
 | | PICA8 made guide/market data on white-box switching
+| [7](references#7) | [Pica8 white box switching fundamentals](https://www.youtube.com/watch?v=2bOX1jlpV8k)
+| | white box switching fundamentals with Pica8 focus
+| [8](references#8) | [Myth-busting: White-box Switches are No Bargain](https://blogs.cisco.com/news/myth-busting-white-box-switches-are-no-bargain)
+| | Cisco bias article on how white-box switching actually costs more money
+| [9](references#9) | [Open Networking vs. Legacy Networking](https://cumulusnetworks.com/lp/total-cost-ownership/)
+| | Joint Cumulus and NVIDIA report on cost reductions when using their open networking solutions
