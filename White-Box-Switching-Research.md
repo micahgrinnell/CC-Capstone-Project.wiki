@@ -19,7 +19,7 @@ This is a relatively older source, originating from PICA8, a prominent NOS devel
    * "This is why all the shite box, software-defined networking vendors either sell the complete switch and OS solution or provide a list of pre-qualified devices so you can directly buy the hardware."
 
 ## [Pica8 White box switching fundamentals](https://www.youtube.com/watch?v=2bOX1jlpV8k)
-
+ 
 This short video gives a basic fundamental overview of what white-box switching is and what its capabilities are. 
 
 ### Important Findings
@@ -28,4 +28,15 @@ This short video gives a basic fundamental overview of what white-box switching 
   * Open vSwitch with open flow controllers
 * There is no reason to be running a proprietary operating system when you can use the more customizable Linux OS's and bash shell.
 
+## [Myth-busting: White-box Switches are No Bargain](https://blogs.cisco.com/news/myth-busting-white-box-switches-are-no-bargain)
+
+A conflicting view on White Boxes from Cisco bashing it's "hidden costs"
+
+### Important Findings
+* Two independent reports highlight how the up-front cost savings of white box switches are small when compared to traditional vendors
+  * "Whitebox Switches are Not Exactly a Bargain" Deutsche Bank (No article found)
+  * ["The Myth of White-Box Network Switches" Forrester](https://www.forrester.com/report/The+Myth+Of+WhiteBox+Network+Switches/-/E-RES118267)
+* "Cisco analysis shows that white-box switches are more expensive when you include operational expenditures, such as integration of third-party software, tools and support costs"
+* Overall this seems like a Cisco ploy in order to steer people away from white boxes 
+  * They want people to purchase their products so they will say that their competition is more expensive. 
 
