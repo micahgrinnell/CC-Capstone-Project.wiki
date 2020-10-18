@@ -8,7 +8,7 @@ Below you will find links to my findings and project:
 
 ## Project Plan
 * Milestone and Issues
-   * [[Project 1]]
+   * [Project 1](https://github.com/micahgrinnell/CCC-410ITS/projects/2)
 * Documentation
    * [[White-Box Switching Research]]
    * [[Network Operating System Research]]
