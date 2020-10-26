@@ -1,4 +1,3 @@
-# Project 1
 ## White-Box Switching Initial Research
 Throughout this design project, my goal is to familiarize myself with the fundamentals of white-box switching, their functionality, and how they can be used most efficiently. I have found several resources that cover white-box switching as well as the most popular network operating systems. These include PICA8, Open Network Linux, and DENT. By the end of this first project, I hope to have a better grasp of white-box switches and their capabilities. 
  
