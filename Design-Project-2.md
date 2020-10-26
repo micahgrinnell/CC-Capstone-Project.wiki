@@ -6,3 +6,9 @@
 * ProtectLI Config
 * Network architecture design
 * Demonstration
+
+## Project Plan
+* Milestones and Issues
+  * [Project 2]
+* Documentation
+  * [[Documentation]]
