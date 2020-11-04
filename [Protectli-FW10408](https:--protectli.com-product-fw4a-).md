@@ -1,4 +1,4 @@
-## [Protectli FW10408](https://protectli.com/product/fw4a/)
+[Protectli FW10408](https://protectli.com/product/fw4a/)
 The device was given to me by Devin Paden to borrow for the extent of this project. The following information is all of the specifications and parts of this device.
 
 ### Product Specifications:
