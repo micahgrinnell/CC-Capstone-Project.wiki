@@ -10,4 +10,4 @@ Protectli is dedicated to providing reliable, cost-effective, and secure compute
 * Documentation
   * [[Protectli Research]]
   * [[Software Testing]]
-  * [[Network Design]]
+  * [[Network Architecture Design]]
