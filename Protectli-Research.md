@@ -3,4 +3,3 @@ Below will be the compilation of all the pages of research I have completed on P
 
 * [[Protectli FW10408]]
 * [[Software Options]]
-  * [[pfSense]]
