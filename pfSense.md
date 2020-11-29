@@ -1,0 +1,1 @@
+pfSense was preloaded onto the device upon initial boot. 
