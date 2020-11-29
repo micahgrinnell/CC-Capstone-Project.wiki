@@ -4,8 +4,8 @@ There are many different pieces of software that can be installed and implemente
 
 
 
-## [pfSense](https://www.pfsense.org/)
-
+## [pfSense](https://www.pfsense.org/)  
+**Came preloaded onto machine**
 
 
 ## [Sophos](https://www.sophos.com/en-us.aspx)
