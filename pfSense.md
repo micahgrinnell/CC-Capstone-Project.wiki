@@ -59,8 +59,13 @@ Upon initial boot, pfSense was already installed so I decided to make it the fir
     * Save and reboot for good measure
     * In pfSense menu select option 13)
     * Proceed with upgrade
-
+10. Update again
+    * My system only updated to 2.3.5 the first time so I had to update again
+    * Set Branch version to 2.4.4
+    * Complete update and reboot
+11. Save and upload config.xml to Github 
+  
 ## Implementation Testing
-
-
+  
+**Here I will be writing down my findings during the capstone implementation stage where I will be doing my testing**
 
