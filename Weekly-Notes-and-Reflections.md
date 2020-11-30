@@ -1,0 +1,2 @@
+**Week of 10/30**
+This week and the week prior I have been working on the setup and preliminary configuration for pfSense, OPNsense, and Sophos. I installed them onto the Protectli device and followed the available documentation to complete the first stage of configuration. During this, I wrote down my process into a note file so that it could be uploaded onto my GitHub at a later date. I am upset with myself for procrastinating this long because I know this would be otherwise unacceptable in any other environment. 
