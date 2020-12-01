@@ -6,10 +6,12 @@ This project looks at the current debate between using larger organizations' net
  
 Throughout this project, I will document my building of a small enterprise network replication using a 4 port Protectli device and Raspberry Pi's. My end goal is to create a comprehensive, interactive and entry-level guide to open-source networking using Protectli products. 
 
+### [[Problem and Purpose Statements]]
+
 # Background
 A high level view of What has gone on before? What are the historical and technological underpinnings of this project.
 
 # Context
-## [[Global and Ethical Concerns]]
+### [[Global and Ethical Concerns]]
 
 # The Plan
