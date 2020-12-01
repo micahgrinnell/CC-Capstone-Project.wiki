@@ -8,4 +8,4 @@ Below is a list of the NOS I have or will test and their respective documentatio
 
 ### [[OPNsense]]
 
-### [[Sophos]]
+### [[Qubes]]
