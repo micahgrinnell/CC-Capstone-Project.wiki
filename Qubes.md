@@ -7,7 +7,7 @@ QubesOS is another free and open-source networking operating system with a focus
 It ensures security by utilising compartmentalization across the whole system. Related applications and services are placed into isloated _qubes_ where they carry out their designated jobs. These can range from user applications to firewall management. The _qubes_ function as virtual machines, each their own independent system running underneath the QubesOS canopy.
   
 For preliminary testing I will be using QubeOS to create firewall and network stack _qubes_. Once implmentation testing begins I will experiment with other services and features QubesOS provides. 
-### This page will be a collection of everything related to pfSense and my project. The sections will go as follows:
+### This page will be a collection of everything related to Qubes and my project. The sections will go as follows:
 1. **Startup & Configuration**
     * A preliminary guide on how to install the software onto the Protectli device 
     * Initial configuration and customization
