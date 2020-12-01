@@ -25,7 +25,7 @@ Since pfSense was already installed on the device, this is the first OS I instal
     * vga image type
     * NYC*BUG Mirror Location
 2. Write image to USB drive
-    * Download Rufus from [https://rufus.ie/](https://rufus.ie/)
+    * Download and use Rufus from [https://rufus.ie/](https://rufus.ie/)
     * Transfer image using Rufus to USB drive
 3. Install OPNsense
     * Boot device to BIOS
