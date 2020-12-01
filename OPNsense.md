@@ -20,12 +20,12 @@ _Again, this is an evolving page so everything seen here is subject to change._
 **In this section will be rough notes of the actions I completed throughout testing. These notes will eventually be turned into an easier to digest guide**  
 
 Since pfSense was already installed on the device, this is the first OS I installed directly onto the device. Below I will outline my process.
-1. Download OPNsense image from (https://opnsense.org/download/)[https://opnsense.org/download/]
+1. Download OPNsense image from [https://opnsense.org/download/](https://opnsense.org/download/)
     * amd64
     * vga image type
     * NYC*BUG Mirror Location
 2. Write image to USB drive
-    * Download Rufus from (https://rufus.ie/)[https://rufus.ie/]
+    * Download Rufus from [https://rufus.ie/](https://rufus.ie/)
     * Transfer image using Rufus to USB drive
 3. Install OPNsense
     * Boot device to BIOS
@@ -61,7 +61,7 @@ Since pfSense was already installed on the device, this is the first OS I instal
     * Save
 10. Save and upload config file to Github
 
-_I found this information on the Protectli site at (https://protectli.com/kb/how-to-install-opnsense-on-the-vault/)[https://protectli.com/kb/how-to-install-opnsense-on-the-vault/]_
+_I found this information on the Protectli site at [https://protectli.com/kb/how-to-install-opnsense-on-the-vault/]_(https://protectli.com/kb/how-to-install-opnsense-on-the-vault/)
   
 ## Implementation Testing
   
