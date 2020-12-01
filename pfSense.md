@@ -21,7 +21,7 @@ _Again, this is an evolving page so everything seen here is subject to change._
 
 **In this section will be rough notes of the actions I completed upon startup. These notes will eventually be turned into an easier to digest guide**  
   
-Upon initial boot, pfSense was already installed so I decided to make it the first software for testing. Below, I will list my first steps for the first configurations:
+Upon initial boot, pfSense was already installed so I decided to make it the first software for testing. In the future information for pfSense installation will be added. Below, I will list my first steps for the first configurations:
 1. Reset to factory defaults
     * em0 was assigned a DHCP address of 10.0.0.34/24
 2. Change the root password
