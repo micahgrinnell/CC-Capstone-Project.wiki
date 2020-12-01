@@ -1,4 +1,4 @@
-![image]()
+![opnsense](https://user-images.githubusercontent.com/47792060/100757674-a7fa5080-33bc-11eb-8692-64c570840b48.jpg)
 
 ## Startup & Configuration
 **In this section will be rough notes of the actions I completed throughout testing. These notes will eventually be turned into an easier to digest guide**  
