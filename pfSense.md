@@ -10,7 +10,7 @@ I have some experience in pfSense from courses I took during my second and third
     * A preliminary guide on how to install the software onto the Protectli device 
     * Initial configuration and customization
 2. **Implementation Testing**
-    * Live notes and findings from my experimentation with the software in the test environment (as displayed in the [[Network Architecture Design]])
+    * Live notes and findings from my experimentation with the software in the test environment ([[Network Architecture Design]])
     * Configuration necessary for my personal environment and services
 3. **Scripts, Ansible, and Other Documentation**
     * Collection of scripts and ansible playbooks I've written to assist with configuration 
