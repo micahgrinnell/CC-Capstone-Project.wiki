@@ -1,8 +1,0 @@
-# The Topic
-This capstone will be based on how Bare Metal Switching and Network Operating Systems (NOS) can be a beneficial alternative to the enterprise network gear from vendors such as Cisco, Dell, and Netgear. 
-
-# Overview
-Every enterprise is in need of a private network in this day and age. By gaining more knowledge of White-Box Switching and open-source NOS I can become a more desirable candidate for an up and coming business. If I start a business, this knowledge can help me even more when creating a private network. By researching the differences between Bare Metal Switching and enterprise standards I can become a more valuable consultant. Having the knowledge of which can be more financially effective is crucial in my opinion. 
-
-## Topic Description
-I will be diving deep into the accessibility of white-box switching along with its monetary benefits. I will attempt to build my own White-Box switch and implement it into a physical local network I can set up in my home. I have several devices I can use for this project, including several Raspberry Pi's, some small switches, and routers. I will also research the most popular open-source NOS to determine which are the most beneficial. Some systems I will look at are Open Network Linux, DENT, and PICA8. The end documentation will serve as a guide for white-box switching, it's pros and cons, and the superior NOS to use in specific situations. 
