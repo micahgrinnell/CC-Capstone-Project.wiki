@@ -8,3 +8,6 @@ Throughout this project, I will document my building of a small enterprise netwo
 
 ## Topic Description
 I will be diving deep into the accessibility of open-source operating systems along with their monetary benefits. Using a replica environment of a small enterprise network I will be able to experiment with their capabilities. I have several devices I can use for this project, including several Raspberry Pi's, some small switches, and routers. Some NOS I will look at are pfSense, Qubes, and PICA8. 
+
+## Topic Decomposition 
+[[Protectli Decomposition]]
