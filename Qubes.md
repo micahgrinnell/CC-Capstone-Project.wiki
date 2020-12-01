@@ -25,7 +25,7 @@ _Again, this is an evolving page so everything seen here is subject to change._
   
 ### Upon installation of Qubes, an error message was recieved: 
 ![qubes unsupported hardware](https://user-images.githubusercontent.com/47792060/100779610-a5a4f000-33d6-11eb-8f9d-304a29c7c4f6.png)  
-After researching this issue I found that QubesOS can only run on their 6 port devices. Will look more into this. 
+**After researching this issue I found that QubesOS can only run on their 6 port devices. Will look more into this.**
 
 1. Download Qubes image from [https://www.qubes-os.org/downloads/](https://www.qubes-os.org/downloads/)
     * Get the latest stable release ISO (at the time of writing this it's 4.0.3)
