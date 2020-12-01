@@ -1,5 +1,22 @@
-![pfSense-Logo](https://user-images.githubusercontent.com/47792060/100550761-25ea1a80-324a-11eb-8619-afea0c9dd103.jpg)
+![pfSense-Logo](https://user-images.githubusercontent.com/47792060/100550761-25ea1a80-324a-11eb-8619-afea0c9dd103.jpg)  
+_PSA: This page's content and layout is **temporary**_
+## About
+pfSense is an open-source routing and firewall software based on FreeBSD. Conveniently, it is also free to download for anybody, all one needs is a USB drive with at least 1 GB. It is most commonly configured and customized using it's easily accessible web interface. A list of available services and features can be found [here](https://www.netgate.com/solutions/pfsense/features.html).
+  
+I have some experience in pfSense from courses I took during my second and third year at Champlain College. It is extremely easy to use and understand, and on top of this, there is extensive documentation available. Playing around with pfSense has proven to be exciting because it's so accessible to even the least experienced user. 
+  
+### This page will be a collection of everything related to pfSense and my project. The sections will go as follows:
+1. **Startup & Configuration**
+    * A preliminary guide on how to install the software onto the Protectli device 
+    * Initial configuration and customization
+2. **Implementation Testing**
+    * Live notes and findings from my experimentation with the software in the test environment (as displayed in the [[Network Architecture Design]])
+    * Configuration necessary for my personal environment and services
+3. **Scripts, Ansible, and Other Documentation**
+    * Collection of scripts and ansible playbooks I've written to assist with configuration 
+    * Other config files or notes I think should be included 
 
+_Again, this is an evolving page so everything seen here is subject to change._
 ## Startup & Configuration 
 
 **In this section will be rough notes of the actions I completed upon startup. These notes will eventually be turned into an easier to digest guide**  
@@ -67,5 +84,4 @@ Upon initial boot, pfSense was already installed so I decided to make it the fir
   
 ## Implementation Testing
   
-**Here I will be writing down my findings during the capstone implementation stage where I will be doing my testing**
-
+## Scripts for Installation and Configuration
