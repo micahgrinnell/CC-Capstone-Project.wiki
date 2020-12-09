@@ -5,6 +5,8 @@
 Small enterprises continuously run into financial and work efficiency trouble when managing their networks. They either have had the same system for the past ten years and see no problem with it. Or, they don't know how to upgrade their network or how to pay for it. Access to a comprehensive, interactive, and entry-level network management guide for small budgets could mitigate these problems. 
 
 ### [[Problem and Purpose Statements]]
+  
+### [[Concerns and Implications]]
 
 ## Background
 For the sake of historical and technical analysis, this capstone project can be broken into several subcategories. The major parts of my project consist of the following: open-source NOS, bare-metal hardware, and entry-level documentation. Below will be the description and background information on each of these subcategories. 
