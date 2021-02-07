@@ -1,4 +1,4 @@
-### Week 2 Reflection
+## Week 2 Reflection
 
 During this week, I, unfortunately, did not complete everything I wanted to. Although I left it out of my written tasks, I organized my workspace and capstone hardware by managing my cables and setting up a designated work area in my apartment room. I am planning on obtaining some sort of organization rack for my hardware so the cables and systems don't get tangled and end up confusing me. It is very frustrating and difficult for me to work efficiently if my area is cluttered and disorganized.  
   
