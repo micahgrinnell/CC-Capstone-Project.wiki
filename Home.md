@@ -22,3 +22,7 @@ This is the wiki for my 2020 Capstone project at Champlain College. Below you wi
 ### [[Sprint Deliverables]]
 ### [[Capstone Implementation Weekly Reflection]]
 ### [[Dependencies]]
+
+## Documentation
+
+## Scripts
