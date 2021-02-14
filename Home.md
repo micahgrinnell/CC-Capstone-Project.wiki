@@ -23,9 +23,9 @@ This is the wiki for my 2020 Capstone project at Champlain College. Below you wi
 ### [[Capstone Implementation Weekly Reflection]]
 ### [[Dependencies]]
 
-## Documentation
-* [[pfSense]]
-* [[Untangle]]
-* [[openWRT]]
+## Documentation & Scripts
+### [[pfSense]]
+### [[Untangle]]
+### [[openWRT]]
 
-## Scripts
+
