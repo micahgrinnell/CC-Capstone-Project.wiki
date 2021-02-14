@@ -1,7 +1,15 @@
-## Week 2 Reflection
+## Week 2 Reflection (02/07/21)
 
 During this week, I, unfortunately, did not complete everything I wanted to. Although I left it out of my written tasks, I organized my workspace and capstone hardware by managing my cables and setting up a designated work area in my apartment room. I am planning on obtaining some sort of organization rack for my hardware so the cables and systems don't get tangled and end up confusing me. It is very frustrating and difficult for me to work efficiently if my area is cluttered and disorganized.  
   
 I did more research on pfSense and its uses by watching some educational videos on Youtube and I've begun to plan out how I will perform testing. This upcoming week I will test and write scripts for pfSense and begin to flesh out the appropriate area on my Github.   
   
 These first couple of weeks of school have been busy as I've been getting back into the grind, but now I feel as though I can finally start to take off on this project. For this next week, I am going to try to complete AT LEAST 1 hour of work every day on my capstone so that I don't have these long days of homework. 
+
+## Week 3 Reflection (02/14/21)
+
+Well, my plan for working a little bit every day didn't pan out as I had hoped. I am going to talk to my doctor about changing my Adderall prescription so that I can take a little every day rather than have one day dedicated to it. I am finishing up my pfSense page this week so all that's left is to write the scripts. My plan is to write down everything I want the scripts to do and then work from that so I can keep the scope in check. 
+
+I am compiling my research from the design stage into a more finalized page so that my thoughts and ideas can be organized and easy to absorb. As of right now I am not sure if I will be sticking to a Github page as my final layout or if I want to go a different route. At this time, Github still seems to be the best option for both wiki writing and organizing files. 
+
+Next week will be my finalization of pfSense documentation and scripts. After that, I will transition to Untangle research and testing, which I look forward to. I have to check in with Devin about whether or not obtaining the six port device will be an option. This I will do tomorrow at our meeting. 
