@@ -19,13 +19,16 @@ This is the wiki for my 2020 Capstone project at Champlain College. Below you wi
 * [[References]] 
 
 # Capstone Implementation (CCC-412)
-### [[Sprint Deliverables]]
-### [[Capstone Implementation Weekly Reflection]]
-### [[Dependencies]]
+## [[Software Testing]]
 
 ## Documentation & Scripts
 ### [[pfSense]]
 ### [[Untangle]]
 ### [[openWRT]]
+
+## Misc. 
+### [[Sprint Deliverables]]
+### [[Capstone Implementation Weekly Reflection]]
+### [[Dependencies]]
 
 
