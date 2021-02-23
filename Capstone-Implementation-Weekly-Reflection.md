@@ -13,3 +13,11 @@ Well, my plan for working a little bit every day didn't pan out as I had hoped. 
 I am compiling my research from the design stage into a more finalized page so that my thoughts and ideas can be organized and easy to absorb. As of right now I am not sure if I will be sticking to a Github page as my final layout or if I want to go a different route. At this time, Github still seems to be the best option for both wiki writing and organizing files. 
 
 Next week will be my finalization of pfSense documentation and scripts. After that, I will transition to Untangle research and testing, which I look forward to. I have to check in with Devin about whether or not obtaining the six port device will be an option. This I will do tomorrow at our meeting. 
+
+## Week 4 Reflection (02/21/21) 
+
+This week I had a meeting with Devin about my progress and any changes I should make this upcoming week. We discussed a potential use for Ansible through pfSense which I will look into more this week. I will try to work on some Ansible Templates so that they can be uploaded onto Github. We also decided I should articulate my specific network architecture so that it is a static variable in my testing of operating systems.
+
+I will also be making videos for each operating system to better show how they're configured, benefits, etc. Another thing we discussed was the potential use of an older foster PC or one of my own to use as a temporary 6 port server so that I can run different NOS. This is something I will have to look more into. 
+
+As for now, I will continue to work on the pfSense work this week and then transition to the next operating system next week. 
