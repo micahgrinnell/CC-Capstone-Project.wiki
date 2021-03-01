@@ -21,3 +21,9 @@ This week I had a meeting with Devin about my progress and any changes I should 
 I will also be making videos for each operating system to better show how they're configured, benefits, etc. Another thing we discussed was the potential use of an older foster PC or one of my own to use as a temporary 6 port server so that I can run different NOS. This is something I will have to look more into. 
 
 As for now, I will continue to work on the pfSense work this week and then transition to the next operating system next week. 
+
+## Week 5 Reflection (02/28/21)  
+  
+This week I finalized my Github documentation for pfSense as well as worked on additional documentation. I added an installation guide as well as an Ansible guide, but I am still completing that one at the time of writing this. I worked on some basic Ansible playbooks using a collection called pfsensible, but ran into errors. My guess is that it either has to do with the collection itself, or the running of ubuntu on Windows. 
+
+Next, I will transition into openWRT, and I hope there are more automation options available to me. Before I start that sprint, however, I want to get at least one ansible playbook working. If it takes too long, I will move on.  
