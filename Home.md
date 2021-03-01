@@ -20,6 +20,7 @@ This is the wiki for my 2020 Capstone project at Champlain College. Below you wi
 
 # Capstone Implementation (CCC-412)
 ## [[Software Testing]]
+## [[Reference Architecture]]
 
 ## Documentation & Scripts
 ### [[pfSense]]
