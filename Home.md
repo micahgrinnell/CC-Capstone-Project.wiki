@@ -31,5 +31,5 @@ This is the wiki for my 2020 Capstone project at Champlain College. Below you wi
 ### [[Sprint 1 Deliverables]]
 ### [[Capstone Implementation Weekly Reflection]]
 ### [[Dependencies]]
-
+### [[References]]
 
