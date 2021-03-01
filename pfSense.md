@@ -14,7 +14,7 @@ Overall, pfSense is the perfect operating system for network beginners and profe
 ![pros and cons](https://user-images.githubusercontent.com/47792060/107886452-ee485180-6ecd-11eb-97d8-e0f151f3b238.PNG)
 
 # Resources
-### [[Manual Startup & Configuration]]
+### [[Manual pfSense Startup & Configuration]]
 ###
 
 ## Scripts
