@@ -7,7 +7,7 @@ This is the wiki for my 2020 Capstone project at Champlain College. Below you wi
 * [LinkedIn](https://www.linkedin.com/in/micah-grinnell/)
 * [Email](mailto:micah.grinnell@verizon.net)
 
-## Capstone Design (CC-410)
+# Capstone Design (CC-410)
 ### Capstone Topic Ideas
 * [[Protectli Networking with Open Source Software]]
 * [[BGP Hijacking]]
