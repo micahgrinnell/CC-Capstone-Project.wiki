@@ -18,3 +18,5 @@
 | | Cisco bias article on how white-box switching actually costs more money
 | [9](references#9) | [Open Networking vs. Legacy Networking](https://cumulusnetworks.com/lp/total-cost-ownership/)
 | | Joint Cumulus and NVIDIA report on cost reductions when using their open networking solutions
+| [10](references#10) | [pfSensible Ansible Collection](https://github.com/pfsensible/core)
+| | Ansible collection for pfSense management
