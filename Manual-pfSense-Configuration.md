@@ -1,7 +1,5 @@
 ## Overview
-The steps that are shown below outline the complete process I took to install and configure pfSense for a 4 port Protectli device. This guide is for those who want to manually configure pfSense through the web interface rather than use Ansible. If you don't fall under that category, go back one page or you can find the [[Ansible pfSense Configuration]] here.  
-  
-## Installation  
+The steps that are shown below outline the complete process I took to configure pfSense for a 4 port Protectli device. This guide is for those who want to manually configure pfSense through the web interface rather than use Ansible. If you don't fall under that category, go back one page or you can find the [[Ansible pfSense Configuration]] here.  
 
 ## Manual Configuration
 1. Reset to factory defaults
