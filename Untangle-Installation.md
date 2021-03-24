@@ -11,8 +11,20 @@ This page will briefly guide you on how to download and install Untangle onto yo
    * Select Untangle ISO file under 'Boot selection'
    * Click start
 4. Once complete insert the USB drive into a networking device
-5. Boot from the USB drive and let Untangle boot into the installer wizard
-6. Follow the defaults of the wizard and reboot 
-7. Once booted to the pfSense option menu, select a guide below:
-   * [[Manual Untangle Configuration]]
-   * [[Scripting with Untangle]]
+5. Boot from the USB drive and let Untangle boot 
+   * Once the menu appears, select Graphical Install
+   * Select language and keyboard language
+   * Select timezone
+   * Choose the main disk to partition and install
+   * Wait for the installation to complete
+6. Follow the setup wizard
+   * Set admin password and email 
+   * Choose install type (I chose Student) and Timezone
+   * Verify NICs are mapped to the desired interface
+   * Configure IP address depending on your individual circumstance (I used DHCP)
+   * Keep 'Router' option selected and change any networking information as needed (I left everything as default)
+   * Ensure 'Automatically Install Upgrades' is selected and press Finish
+   * Press 'Go to Dashboard'
+7. : From here, decide which configuration guide you would like to follow: 
+   * [[Untangle Configuration Using GUI]]
+   * [[Untangle Configuration Using Scripts]]
