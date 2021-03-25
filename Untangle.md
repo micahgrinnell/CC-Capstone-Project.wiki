@@ -15,7 +15,7 @@ Untangle is one the oldest, most trusted, and reliable networking solutions for 
 ### [[Untangle Installation]]
 ### [[Untangle Configuration Using GUI]]
 ### [[Untangle Configuration Using Scripts]]
-### [[Scripts & Other Files]]
+### [ngfwfiles.ps1](https://github.com/micahgrinnell/CCC-410ITS/blob/master/ngfwfiles.ps1)
 
 
 
