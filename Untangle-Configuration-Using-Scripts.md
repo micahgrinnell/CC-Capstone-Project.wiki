@@ -3,5 +3,6 @@ This page is for those who wish to configure Untangle's NG Firewall using script
    
 Configuring the device via scripts that are run from the router seemed out of scope and extremely underdocumented. Instead, I decided using scripts to create configuration files seemed much more useful. The final script I came up with takes IPs from a CSV, converts the information into the JSON rule format, and then saves the list of rules to a JSON file. It offers 3 rule types to choose from in a formated menu: Firewall, NAT, and Filter. The user can then import these files directly to the Untangle web GUI. 
 
+### Powershell script:
 ### [ngfwfiles.ps1](https://github.com/micahgrinnell/CCC-410ITS/)
 
