@@ -28,7 +28,7 @@ This is the wiki for my 2020 Capstone project at Champlain College. Below you wi
 ### [[openWRT]]
 
 ## Misc. 
-### [[Sprint 1 Deliverables]]
+### [[Sprint Deliverables]]
 ### [[Capstone Implementation Weekly Reflection]]
 ### [[Dependencies]]
 ### [[References]]
