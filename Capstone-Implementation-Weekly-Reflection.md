@@ -27,3 +27,29 @@ As for now, I will continue to work on the pfSense work this week and then trans
 This week I finalized my Github documentation for pfSense as well as worked on additional documentation. I added an installation guide as well as an Ansible guide, but I am still completing that one at the time of writing this. I worked on some basic Ansible playbooks using a collection called pfsensible, but ran into errors. My guess is that it either has to do with the collection itself, or the running of ubuntu on Windows. 
 
 Next, I will transition into openWRT, and I hope there are more automation options available to me. Before I start that sprint, however, I want to get at least one ansible playbook working. If it takes too long, I will move on.  
+
+## Week 6 Reflection (03/07/21)
+
+Turns out openWRT doesn't have much support for the Protectli device I have, so I will pivot to Untangle this sprint. 
+  
+I didn't do much substantial work this week, just did some preliminary Untangle research. I tried looking for automation support but didn't have any luck. Instead, I decided to focus next week on researching scripting techniques with NGFW. I also installed it onto my USB drive but didn't install it onto the Protectli device yet. 
+
+## Week 7 Reflection (03/14/21)
+
+For week 7, I mostly did automation research for Untangle but didn't have much success in finding 'easy' solutions. NGFW devs put a test directory for python scripting deep in the NGFW files, but there is no supporting documentation. After much researching on the Untangle forums, Github, and Stack Overflow I found little to no substantial scripting support. 
+
+This week I also installed and manually configured NGFW onto my Protectli device and wrote some basic documentation. Next week I will beef up my installation and GUI configuration documentation and post it to my Github page.
+
+## Week 8 Reflection (03/21/21)
+
+This week I found a possible scripting solution for Untangle using Powershell. Rather than directly manipulating the device, my script aims to create configuration documents that can be uploaded to the GUI. While this technique is not ideal, it is better than failing to find any automation solutions for Untangle. Besides, I have high hopes for how this script will function. 
+
+Finished my first draft for the installation and configuration documentation to be put on my page. 
+
+## Week 9 Reflection (03/28/21)
+
+For the final week of this sprint, I posted my first draft documentation for installation, GUI configuration, and scripting using Powershell. The script works well after some testing and shows promise for expandability into other functions. I finalized my Untangle page and added any more detail that was required. 
+
+This week I also presented my progress to the class and professor and received no questions. 
+
+## Week 10 Reflection (04/04/21)
