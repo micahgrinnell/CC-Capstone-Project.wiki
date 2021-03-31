@@ -16,7 +16,6 @@ This is the wiki for my 2020 Capstone project at Champlain College. Below you wi
 * [[Design Project 1]]
 * [[Design Project 2]]
 * [[Capstone Topic]]
-* [[References]] 
 
 # Capstone Implementation (CCC-412)
 ### [[Software Testing]]
@@ -28,7 +27,7 @@ This is the wiki for my 2020 Capstone project at Champlain College. Below you wi
 ### [[openWRT]]
 
 ## Misc. 
-### [[Sprint Deliverables]]
+### [[Sprint Deliverables and Outcomes]]
 ### [[Capstone Implementation Weekly Reflection]]
 ### [[Dependencies]]
 ### [[References]]
