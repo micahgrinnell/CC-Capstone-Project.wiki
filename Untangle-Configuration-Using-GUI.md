@@ -1,5 +1,5 @@
 ## Overview
-The steps that are shown below outline the complete process I took to configure Untangle for a 4 port Protectli device. This guide is for those who want to manually configure pfSense through the web interface rather than use scripts. If you don't fall under that category, go back one page or you can find the [[Configure Untangle Using Scripts]] guide here.  
+The steps that are shown below outline the complete process I took to configure Untangle for a 4 port Protectli device. This guide is for those who want to manually configure pfSense through the web interface rather than use scripts. If you don't fall under that category, go back one page or you can find the [[Untangle Configuration Using Scripts]] guide here.  
 
 ## Manual GUI Configuration
 1. You will first be prompted to create an Untangle account
