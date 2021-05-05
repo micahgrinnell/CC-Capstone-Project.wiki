@@ -1,0 +1,12 @@
+### Suggested Packages
+* [Adblock](https://openwrt.org/docs/guide-user/services/ad-blocking)
+* [Reduce latency/lag](https://openwrt.org/docs/guide-user/network/traffic-shaping/sqm)
+* [Wireguard Server](https://openwrt.org/docs/guide-user/services/vpn/wireguard/server)
+* [Wireguard Client](https://openwrt.org/docs/guide-user/services/vpn/wireguard/client)
+* [DNS Encryption](https://openwrt.org/docs/guide-user/services/dns/start#encryption)
+* [Tor Client](https://openwrt.org/docs/guide-user/services/vpn/wireguard/client)
+* [Home Automation](https://openwrt.org/docs/guide-user/services/automation/domoticz)
+* [BCP38](https://openwrt.org/packages/pkgdata/bcp38)
+* [Weather station](https://openwrt.org/docs/guide-user/services/automation/pywws)
+* [Banip](https://openwrt.org/packages/pkgdata/banip)
+* [DNS Recursion](https://openwrt.org/packages/pkgdata/luci-app-unbound)
