@@ -33,5 +33,6 @@ Under the 'System' drop-down menu at the top, there are pages for changing speci
 This page is for downloading and implementing exterior packages that can improve your OpenWrt system. To add a package click 'Update lists...' then search for the desired mod in the filter. The page below has a list of add-ons I suggest you install and some that are situational.
 ### [[Recommended Packages]]
 
-### **Backup**
+### **Backup / Flash Firmware**
+As stated at the top of the page, I suggest downloading the backup file once your configuration is done. To download the file, simply press the Generate archive button under 'Backup'. Now if any unexpected issues arise on your machine you can revert back by pressing the Upload archive and using the .tar file downloaded earlier. 
 
