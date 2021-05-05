@@ -1,4 +1,4 @@
-## [[Home]]
+### [[Home]]
 
 ## [[Capstone Topic]]
 * [[References]]
