@@ -23,3 +23,4 @@ _These apps are ordered from top to bottom in accordance with how important I th
 ### [Weather station](https://openwrt.org/docs/guide-user/services/automation/pywws)
 > Record weather statistics using a home weather station and post them on a webserver.
 
+[[System]]
