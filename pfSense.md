@@ -1,7 +1,7 @@
 
 ***
 
-![pfSense_logo](https://cms.bdkinc.com/uploads/_/originals/5734d8e1-eff3-4779-b768-f7458eb1fcd6.png)
+![PfSense_logo](https://user-images.githubusercontent.com/47792060/117197546-f077c900-adb5-11eb-9c7f-fe112cd1a9e7.png)
 
 ***
 
