@@ -9,5 +9,3 @@ There are several basic configurations we want to apply to our pfSense system us
 `ansible-galaxy collection install pfsensible.core`  
    
 Once it was installed I looked through the available documentation on the GitHub page so I could get a grasp on how the syntax works within Ansible. I suggest you do the same. 
-
-In the section below I will list the available Ansible playbooks I have written and what they each do. 
