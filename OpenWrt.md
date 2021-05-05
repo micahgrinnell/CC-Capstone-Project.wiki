@@ -13,7 +13,7 @@ OpenWrt is different than the other open-source NOS I've played with this past s
 ![pros](https://user-images.githubusercontent.com/47792060/117080000-ef3d9200-ad0a-11eb-9d90-750d596a62f8.PNG)
 # Resources
 ### [[OpenWrT Installation]]
-### [[Manual OpenWRT Configuration]]
+### [[OpenWRT Configuration Using GUI]]
 ### [[Automation with OpenWRT]]
 ### [[Files]]
 
