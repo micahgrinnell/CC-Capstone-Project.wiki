@@ -7,7 +7,8 @@ This 'guide' will be split into two sections, changes I highly recommend doing, 
 ![dashboard](https://user-images.githubusercontent.com/47792060/117171981-5efa5e00-ad99-11eb-9bd2-cf18710fb5d8.PNG)
 
 ## Recommended Hardening and QoL Changes
-* [[System Changes]] 
+* [[System]] 
+* [[Network Changes]]
 * Change LAN static address from default
 * Change DHCP and DNS files
 * Change DNS server port
