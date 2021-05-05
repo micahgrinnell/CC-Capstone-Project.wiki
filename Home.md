@@ -24,7 +24,7 @@ This is the wiki for my 2020 Capstone project at Champlain College. Below you wi
 ## Documentation & Scripts
 ### [[pfSense]]
 ### [[Untangle]]
-### [[openWRT]]
+### [[OpenWrt]]
 
 ## Misc. 
 ### [[Sprint Deliverables and Outcomes]]
