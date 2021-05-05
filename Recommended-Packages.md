@@ -21,6 +21,9 @@ _These apps are ordered from top to bottom in accordance with how important I th
 ### [Home Automation](https://openwrt.org/docs/guide-user/services/automation/domoticz)
 > Monitor and configure lights, switches, sensors, resource consumption, and much more. 
 ### [Weather station](https://openwrt.org/docs/guide-user/services/automation/pywws)
-> Record weather statistics using a home weather station and post them on a webserver.
+> Record weather statistics using a home weather station and post them on a webserver.   
+   
+  
+***
 
-[[System]]
+### [[System]] - _go back to the previous page_
