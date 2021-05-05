@@ -20,3 +20,8 @@
 | | Joint Cumulus and NVIDIA report on cost reductions when using their open networking solutions
 | [10](references#10) | [pfSensible Ansible Collection](https://github.com/pfsensible/core)
 | | Ansible collection for pfSense management
+| [11](references#11) | [OpenWrt Documentation](https://openwrt.org/docs/guide-user/start)
+| | Official OpenWrt documentation
+| [12](references#12) | [Protectli OpenWrt Install](https://protectli.com/kb/openwrt-on-the-vault/)
+| | Article on how to install OpenWrt on Protectli device
+
