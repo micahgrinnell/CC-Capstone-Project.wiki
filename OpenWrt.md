@@ -11,11 +11,12 @@ OpenWrt is different than the other open-source NOS I've played with this past s
 
 ## Pros and Cons
 ![pros](https://user-images.githubusercontent.com/47792060/117080000-ef3d9200-ad0a-11eb-9d90-750d596a62f8.PNG)
-# Resources
+
+# Documentation
 ### [[OpenWrT Installation]]
 ### [[OpenWRT Configuration Using GUI]]
 ### [[OpenWRT Configuration Using CLI and Scripts]]
 
-
+## Conclusion
 
 
