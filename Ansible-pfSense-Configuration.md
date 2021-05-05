@@ -10,4 +10,4 @@ There are several basic configurations we want to apply to our pfSense system us
    
 Once it was installed I looked through the available documentation on the GitHub page so I could get a grasp on how the syntax works within Ansible. I suggest you do the same. 
 
-**Due to time restrictions and scope, I was unable to complete any substantial Ansible playbooks that configure a pfSense machine without failure**
+### Due to time restrictions and scope, I was unable to complete any substantial Ansible playbooks that configure a pfSense machine without failure
