@@ -1,0 +1,1 @@
+Update SSH access, verify time, change logging, change root password if needed, remove wan access, change lan port, remove root login, ssh-keys, and add admin account, packages, startup, save backup
