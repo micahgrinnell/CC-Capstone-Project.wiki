@@ -1,0 +1,1 @@
+Change LAN static address from default, Change DHCP and DNS files, Change DNS server port, [Set basic firewall zone settings](https://openwrt.org/docs/guide-user/firewall/fw3_configurations/fw3_config_examples)
