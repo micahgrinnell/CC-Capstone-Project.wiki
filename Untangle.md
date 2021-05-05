@@ -11,11 +11,11 @@ Untangle is one the oldest, most trusted, and reliable networking solutions for 
 ## Pros and Cons
 ![untangleproscons](https://user-images.githubusercontent.com/47792060/112359920-2b131f80-8ca8-11eb-9b96-6f0532d8f868.PNG)
 
-# Resources
+# Documentation
 ### [[Untangle Installation]]
 ### [[Untangle Configuration Using GUI]]
 ### [[Untangle Configuration Using Scripts]]
 ### [ngfwfiles.ps1](https://github.com/micahgrinnell/CCC-410ITS/blob/master/ngfwfiles.ps1)
 
-
+## Conclusion
 
