@@ -14,7 +14,7 @@ OpenWrt is different than the other open-source NOS I've played with this past s
 # Resources
 ### [[OpenWrT Installation]]
 ### [[OpenWRT Configuration Using GUI]]
-### [[OpenWRT Configuration Using CLI & Scripts]]
+### [[OpenWRT Configuration Using CLI and Scripts]]
 
 
 
