@@ -8,7 +8,8 @@ This 'guide' will be split into two sections, changes one should make under the 
 ### **This overview page will give you a broad idea of whats going within your system. All of the configuration we will be doing will be under the 'System' and 'Network' tabs at the top of the page.**
 
 # Recommended Hardening and QoL Changes
-### [[System]] 
+
 ### [[Network]] 
+### [[System]] 
 
 
